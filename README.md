@@ -2,7 +2,7 @@
 
 **Course:** IT3081 – Statistical Modelling  
 **Project type:** Group Consultancy Project  
-**Case organization:** BladeGen Tech – Multi-Outlet Food & Beverage (F&B) Chain  
+**Case organization:** Multi-Outlet Food & Beverage (F&B) Chain  
 **Language:** R
 
 ## Project Overview
